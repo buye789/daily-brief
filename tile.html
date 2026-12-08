@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>buye tile</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #07090d;
+        color: #9ad7ff;
+        font: 14px/1.4 ui-monospace, Consolas, monospace;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        text-align: center;
+      }
+      a {
+        color: #6ecbff;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="msg">定位窗口 → 打开原文…</div>
+    <script>
+      (function () {
+        const q = new URLSearchParams(location.search);
+        const key = q.get("k");
+        let payload = null;
+
+        if (key) {
+          try {
+            const raw = localStorage.getItem(key);
+            if (raw) payload = JSON.parse(raw);
+          } catch (_) {}
+          try {
+            localStorage.removeItem(key);
+          } catch (_) {}
+        }
+
+        if (!payload) {
+          const url = q.get("url");
+          if (url) {
+            payload = {
+              url,
+              left: Number(q.get("left")),
+              top: Number(q.get("top")),
+              w: Number(q.get("w")),
+              h: Number(q.get("h")),
+            };
+          }
+        }
+
+        const msg = document.getElementById("msg");
+        if (!payload?.url) {
+          msg.innerHTML =
+            "缺少跳转目标。<br />请回到简报页重新点击「分别打开」。";
+          return;
+        }
+
+        const left = Number(payload.left);
+        const top = Number(payload.top);
+        const w = Number(payload.w);
+        const h = Number(payload.h);
+
+        function place() {
+          if (Number.isFinite(w) && Number.isFinite(h) && w > 0 && h > 0) {
+            try {
+              window.resizeTo(w, h);
+            } catch (_) {}
+          }
+          if (Number.isFinite(left) && Number.isFinite(top)) {
+            try {
+              window.moveTo(left, top);
+            } catch (_) {}
+          }
+        }
+
+        place();
+        requestAnimationFrame(place);
+
+        const target = payload.url;
+        msg.textContent = "正在打开原文…";
+        setTimeout(() => {
+          place();
+          location.replace(target);
+        }, 60);
+      })();
+    </script>
+  </body>
+</html>

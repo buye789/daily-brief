@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>READER // buye</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="reader.css" />
+  </head>
+  <body class="reader-body">
+    <div class="crt" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <div class="shell reader-shell">
+      <header class="topbar">
+        <div class="topbar__brand">
+          <span class="mark">+</span>
+          <span>buye</span>
+          <span class="dim">//</span>
+          <span>READER</span>
+        </div>
+        <div class="topbar__meta">
+          <span id="reader-clock">00:00:00</span>
+          <span class="sep">|</span>
+          <span id="reader-status">BOOT</span>
+          <span class="sep">|</span>
+          <span class="live"><i></i> LINK STABLE</span>
+        </div>
+      </header>
+
+      <main class="reader-main">
+        <aside class="reader-rail">
+          <div class="kicker">[ INTAKE ]</div>
+          <div id="rail-meta" class="reader-rail__meta">LOADING…</div>
+          <div class="reader-rail__actions">
+            <button class="btn btn--primary" type="button" id="btn-probe-done">取证完毕 · 关闭视窗</button>
+            <button class="btn btn--primary" type="button" id="btn-probe-toggle">取证模式 · 开</button>
+            <a id="btn-origin" class="btn" href="#" target="_blank" rel="noreferrer">打开原始链接</a>
+            <button class="btn" type="button" id="btn-copy-fetch">复制抓取命令</button>
+            <button class="btn" type="button" id="btn-reload">重新装载摘录</button>
+            <button class="btn" type="button" id="btn-close">关闭视窗</button>
+          </div>
+          <div class="reader-rail__clips">
+            <div class="kicker" style="margin:0 0 .35rem">CLIPS · 本文</div>
+            <div id="rail-clips" class="reader-clips-list">尚无划词</div>
+          </div>
+          <div class="reader-rail__cmd">
+            <div class="kicker" style="margin:0 0 .35rem">FETCH CMD</div>
+            <code id="fetch-cmd" class="reader-code">npm run fetch:articles -- &lt;id&gt;</code>
+            <div id="poll-hint" class="reader-rail__poll" hidden></div>
+          </div>
+          <div class="reader-rail__note">
+            取证默认开启：划词 → 投入证据篮 → 点「取证完毕」关窗回简报。点 CLIP 可高亮回跳。
+          </div>
+        </aside>
+
+        <section class="reader-stage">
+          <div class="kicker" id="reader-kicker">[ READING SHELL ]</div>
+          <h1 class="reader-title" id="reader-title">…</h1>
+          <div class="reader-byline" id="reader-byline"></div>
+          <article class="reader-article" id="reader-article">
+            <p class="reader-loading">正在装载摘录…</p>
+          </article>
+
+          <details class="reader-paste">
+            <summary>正文不完整？粘贴补全（本地保存）</summary>
+            <textarea
+              id="paste-field"
+              rows="8"
+              placeholder="从原文复制正文粘贴到这里，保存后优先显示你的补全版…"
+            ></textarea>
+            <div class="toolbar">
+              <button class="btn btn--primary" type="button" id="btn-save-paste">保存补全</button>
+              <button class="btn" type="button" id="btn-clear-paste">清除补全</button>
+            </div>
+          </details>
+        </section>
+      </main>
+
+      <footer class="bottombar">
+        <span>[ UNIT / READER ]</span>
+        <span id="reader-crumb">PATH: READ</span>
+        <span>REV 0.9 // SHELL</span>
+      </footer>
+    </div>
+
+    <div id="sel-toolbar" class="sel-toolbar" hidden>
+      <input id="sel-label" class="sel-toolbar__input" maxlength="80" placeholder="关键词标签（可改）" />
+      <button class="btn btn--primary" type="button" id="btn-clip-add">投入证据篮</button>
+      <button class="btn" type="button" id="btn-clip-cancel">取消</button>
+    </div>
+
+    <script src="evidence-store.js"></script>
+    <script src="reader.js"></script>
+  </body>
+</html>

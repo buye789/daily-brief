@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-06",
+  "package": "tech-ai",
+  "headline": "比特币币值跌至 4.1 万美元左右",
+  "lede": "今日简报已就绪。点开板块，勾选条目，开始你的第一步。",
+  "sections": [
+    {
+      "id": "solidot",
+      "tag": "板块 // Solidot 奇客 · 中文科技",
+      "title": "比特币币值跌至 4.1 万美元左右",
+      "summary": "比特币币值跌至 4.1 万美元左右；天问二号完成首次小行星采样；加州居民有权要求与大公司的真人客服对话",
+      "teaser": "要把这条变成可执行的第一步吗？",
+      "options": [
+        {
+          "id": "t1",
+          "label": "拆解核心概念",
+          "outcome": "产出：概念卡"
+        },
+        {
+          "id": "t2",
+          "label": "写最小复现实验",
+          "outcome": "产出：五分钟小成果 + 结构化项目案"
+        },
+        {
+          "id": "t3",
+          "label": "对比两个方案",
+          "outcome": "产出：对照表"
+        }
+      ],
+      "articles": [
+        {
+          "id": "solidot-1",
+          "title": "比特币币值跌至 4.1 万美元左右",
+          "url": "https://www.solidot.org/story?sid=86088",
+          "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问",
+          "publishedAt": "Sat, 05 Dec 2026 22:02:35 +0800",
+          "sourceId": "solidot",
+          "sourceName": "Solidot 奇客",
+          "category": "tech",
+          "subcategory": "cn-tech"
+        },
+        {
+          "id": "solidot-2",
+          "title": "天问二号完成首次小行星采样",
+          "url": "https://www.solidot.org/story?sid=86087",
+          "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年",
+          "publishedAt": "Sat, 05 Dec 2026 21:30:48 +0800",
+          "sourceId": "solidot",
+          "sourceName": "Solidot 奇客",
+          "category": "tech",
+          "subcategory": "cn-tech"
+        },
+        {
+          "id": "solidot-3",
+          "title": "加州居民有权要求与大公司的真人客服对话",
+          "url": "https://www.solidot.org/story?sid=86086",
+          "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清",
+          "publishedAt": "Sat, 05 Dec 2026 21:13:29 +0800",
+          "sourceId": "solidot",
+          "sourceName": "Solidot 奇客",
+          "category": "tech",
+          "subcategory": "cn-tech"
+        },
+        {
+          "id": "solidot-4",
+          "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+          "url": "https://www.solidot.org/story?sid=86085",
+          "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服",
+          "publishedAt": "Sat, 05 Dec 2026 20:52:41 +0800",
+          "sourceId": "solidot",
+          "sourceName": "Solidot 奇客",
+          "category": "tech",
+          "subcategory": "cn-tech"
+        },
+        {
+          "id": "solidot-5",
+          "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+          "url": "https://www.solidot.org/story?sid=86084",
+          "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国",
+          "publishedAt": "Sat, 05 Dec 2026 19:21:36 +0800",
+          "sourceId": "solidot",
+          "sourceName": "Solidot 奇客",
+          "category": "tech",
+          "subcategory": "cn-tech"
+        }
+      ],
+      "sourceId": "solidot",
+      "sourceName": "Solidot 奇客",
+      "category": "tech",
+      "subcategory": "cn-tech"
+    },
+    {
+      "id": "juejin",
+      "tag": "板块 // 掘金 · 中文社区",
+      "title": "我把颜色选择器拆成了 15 个插件，最后长成了 22 个",
+      "summary": "我把颜色选择器拆成了 15 个插件，最后长成了 22 个包；断电后参数为什么全没了：把小车配置安全地存进 Flash；01｜VSS 400MB 就是内存泄漏吗？搞懂 Linux VSS、RSS、PSS 进程内存",
+      "teaser": "要把这条变成可执行的第一步吗？",
+      "options": [
+        {
+          "id": "t1",
+          "label": "拆解核心概念",
+          "outcome": "产出：概念卡"
+        },
+        {
+          "id": "t2",
+          "label": "写最小复现实验",
+          "outcome": "产出：五分钟小成果 + 结构化项目案"
+        },
+        {
+          "id": "t3",
+          "label": "对比两个方案",
+          "outcome": "产出：对照表"
+        }
+      ],
+      "articles": [
+        {
+          "id": "juejin-1",
+          "title": "我把颜色选择器拆成了 15 个插件，最后长成了 22 个包",
+          "url": "https://juejin.cn/post/7715733370110705715",
+          "summary": "我把颜色选择器拆成了 15 个插件，最后长成了 22 个包 ew-color-picker 的 1.x 早就该重构了。 2.0 到底怎么改，我在脑子里反复过了很久：继续加配置项，还是把界面整个拆开？想",
+          "publishedAt": "Sun, 06 Dec 2026 09:01:25 GMT",
+          "sourceId": "juejin",
+          "sourceName": "掘金",
+          "category": "tech",
+          "subcategory": "cn-community"
+        },
+        {
+          "id": "juejin-2",
+          "title": "断电后参数为什么全没了：把小车配置安全地存进 Flash",
+          "url": "https://juejin.cn/post/7715690531715907647",
+          "summary": "刚调好的参数，上电就恢复原样，菜单断电前记住了，我却忘记了只能重新调一遍。这份存档该放在哪一页、写到一半掉电会怎样，下次开机又凭什么判断它是完整的？",
+          "publishedAt": "Sun, 06 Dec 2026 07:22:01 GMT",
+          "sourceId": "juejin",
+          "sourceName": "掘金",
+          "category": "tech",
+          "subcategory": "cn-community"
+        },
+        {
+          "id": "juejin-3",
+          "title": "01｜VSS 400MB 就是内存泄漏吗？搞懂 Linux VSS、RSS、PSS 进程内存",
+          "url": "https://juejin.cn/post/7715690531715891263",
+          "summary": "线上看到 VSS 高先别急着判内存泄漏。本文通过可复现实验，区分 VSS、RSS、PSS，讲解虚拟内存原理，给出进程内存指标排查流程。",
+          "publishedAt": "Sun, 06 Dec 2026 07:09:30 GMT",
+          "sourceId": "juejin",
+          "sourceName": "掘金",
+          "category": "tech",
+          "subcategory": "cn-community"
+        },
+        {
+          "id": "juejin-4",
+          "title": "工具转换 vs LLM 转换：以 Markdown 转 AsciiDoc 为例",
+          "url": "https://juejin.cn/post/7715483987427524650",
+          "summary": "一、问题背景 我在发博客时，会用 Markdown，但实际真正的文档更喜欢用 AsciiDoc，因为它的表现力更强。于是就有了一个高频需求：把 Markdown 一键转成 AsciiDoc。 这个方向",
+          "publishedAt": "Sun, 06 Dec 2026 03:34:39 GMT",
+          "sourceId": "juejin",
+          "sourceName": "掘金",
+          "category": "tech",
+          "subcategory": "cn-community"
+        },
+        {
+          "id": "juejin-5",
+          "title": "从单机配置到跨机工程化：项目级极速门禁、三插件拆分与按需启停实战",
+          "url": "https://juejin.cn/post/7715514055364149283",
+          "summary": "Antigravity 跨机工程化实战：<1s 增量 Stop 门禁防死循环、三套原生插件拆分与 strip_keys 按需启停，附 agy-usage 与 Sidecar 实测取舍。",
+          "publishedAt": "Sun, 06 Dec 2026 01:42:21 GMT",
+          "sourceId": "juejin",
+          "sourceName": "掘金",
+          "category": "tech",
+          "subcategory": "cn-community"
+        }
+      ],
+      "sourceId": "juejin",
+      "sourceName": "掘金",
+      "category": "tech",
+      "subcategory": "cn-community"
+    },
+    {
+      "id": "openai-news",
+      "tag": "板块 // OpenAI News · AI 资讯",
+      "title": "Joint statement from OpenAI ",
+      "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography；Expanding AI access for California’s public servants；Sierra completes 3 months of w",
+      "teaser": "要把这条变成可执行的第一步吗？",
+      "options": [
+        {
+          "id": "t1",
+          "label": "拆解核心概念",
+          "outcome": "产出：概念卡"
+        },
+        {
+          "id": "t2",
+          "label": "写最小复现实验",
+          "outcome": "产出：五分钟小成果 + 结构化项目案"
+        },
+        {
+          "id": "t3",
+          "label": "对比两个方案",
+          "outcome": "产出：对照表"
+        }
+      ],
+      "articles": [
+        {
+          "id": "openai-news-1",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "publishedAt": "Sat, 05 Dec 2026 09:00:00 GMT",
+          "sourceId": "openai-news",
+          "sourceName": "OpenAI News",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "openai-news-2",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "publishedAt": "Fri, 04 Dec 2026 16:00:00 GMT",
+          "sourceId": "openai-news",
+          "sourceName": "OpenAI News",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "openai-news-3",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "sourceId": "openai-news",
+          "sourceName": "OpenAI News",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "openai-news-4",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "sourceId": "openai-news",
+          "sourceName": "OpenAI News",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "openai-news-5",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+          "publishedAt": "Thu, 03 Dec 2026 14:00:00 GMT",
+          "sourceId": "openai-news",
+          "sourceName": "OpenAI News",
+          "category": "tech",
+          "subcategory": "ai-news"
+        }
+      ],
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "category": "tech",
+      "subcategory": "ai-news"
+    },
+    {
+      "id": "tldr-ai",
+      "tag": "板块 // TLDR AI · AI 资讯",
+      "title": "Qwen 4 🤖, Cognition hits $7",
+      "summary": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯；Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐；Amazon Ergo 🏋️, Nemotron 4 ⚙️, ",
+      "teaser": "要把这条变成可执行的第一步吗？",
+      "options": [
+        {
+          "id": "t1",
+          "label": "拆解核心概念",
+          "outcome": "产出：概念卡"
+        },
+        {
+          "id": "t2",
+          "label": "写最小复现实验",
+          "outcome": "产出：五分钟小成果 + 结构化项目案"
+        },
+        {
+          "id": "t3",
+          "label": "对比两个方案",
+          "outcome": "产出：对照表"
+        }
+      ],
+      "articles": [
+        {
+          "id": "tldr-ai-1",
+          "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+          "url": "https://tldr.tech/ai/2026-12-04",
+          "summary": "",
+          "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+          "sourceId": "tldr-ai",
+          "sourceName": "TLDR AI",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "tldr-ai-2",
+          "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+          "url": "https://tldr.tech/ai/2026-12-03",
+          "summary": "",
+          "publishedAt": "Thu, 03 Dec 2026 00:00:00 GMT",
+          "sourceId": "tldr-ai",
+          "sourceName": "TLDR AI",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "tldr-ai-3",
+          "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+          "url": "https://tldr.tech/ai/2026-12-02",
+          "summary": "",
+          "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT",
+          "sourceId": "tldr-ai",
+          "sourceName": "TLDR AI",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "tldr-ai-4",
+          "title": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+          "url": "https://tldr.tech/ai/2026-12-01",
+          "summary": "",
+          "publishedAt": "Tue, 01 Dec 2026 00:00:00 GMT",
+          "sourceId": "tldr-ai",
+          "sourceName": "TLDR AI",
+          "category": "tech",
+          "subcategory": "ai-news"
+        },
+        {
+          "id": "tldr-ai-5",
+          "title": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
+          "url": "https://tldr.tech/ai/2026-11-30",
+          "summary": "",
+          "publishedAt": "Mon, 30 Nov 2026 00:00:00 GMT",
+          "sourceId": "tldr-ai",
+          "sourceName": "TLDR AI",
+          "category": "tech",
+          "subcategory": "ai-news"
+        }
+      ],
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "category": "tech",
+      "subcategory": "ai-news"
+    }
+  ],
+  "meta": {
+    "generatedAt": "2026-12-06T09:54:58.857Z",
+    "timezone": "Asia/Shanghai",
+    "usedLlm": false,
+    "okSources": 4,
+    "totalSources": 5,
+    "fetchLog": [
+      {
+        "id": "solidot",
+        "name": "Solidot 奇客",
+        "ok": true,
+        "count": 8,
+        "error": null
+      },
+      {
+        "id": "juejin",
+        "name": "掘金",
+        "ok": true,
+        "count": 8,
+        "error": null
+      },
+      {
+        "id": "openai-news",
+        "name": "OpenAI News",
+        "ok": true,
+        "count": 8,
+        "error": null
+      },
+      {
+        "id": "huggingface-blog",
+        "name": "Hugging Face Blog",
+        "ok": false,
+        "count": 0,
+        "error": "fetch failed"
+      },
+      {
+        "id": "tldr-ai",
+        "name": "TLDR AI",
+        "ok": true,
+        "count": 8,
+        "error": null
+      }
+    ]
+  }
+}

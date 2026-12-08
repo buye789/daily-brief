@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DAILY BRIEF // buye</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="crt" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div id="persona-cut" class="persona-cut" hidden aria-hidden="true">
+    <div class="persona-cut__bar persona-cut__bar--1"></div>
+    <div class="persona-cut__bar persona-cut__bar--2"></div>
+    <div class="persona-cut__bar persona-cut__bar--3"></div>
+    <div class="persona-cut__flash"></div>
+    <div class="persona-cut__stamp">
+      <span class="persona-cut__stamp-kicker">SYSTEM</span>
+      <span class="persona-cut__stamp-word">BOOT</span>
+    </div>
+  </div>
+
+  <div id="app" class="shell">
+    <header class="topbar">
+      <div class="topbar__brand">
+        <span class="mark">+</span>
+        <span>buye</span>
+        <span class="dim">//</span>
+        <span>DAILY BRIEF</span>
+      </div>
+      <div class="topbar__meta">
+        <span id="clock">00:00:00</span>
+        <span class="sep">|</span>
+        <span id="date-label">DATE</span>
+        <span class="sep">|</span>
+        <span class="live" id="link-status" data-state="loading"><i></i> LINK…</span>
+        <button
+          id="btn-pause"
+          class="pause-btn"
+          type="button"
+          title="Pause · ESC / P"
+          aria-label="Pause menu / Boot"
+        >
+          <span class="pause-btn__icon" aria-hidden="true"></span>
+          <span class="pause-btn__label">PAUSE</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="stage" class="stage" data-screen="boot"></main>
+
+    <footer class="bottombar">
+      <span>[ buye ]</span>
+      <span id="path-crumb" class="path-crumb"><span class="path-crumb__label">PATH:</span><span class="path-crumb__seg path-crumb__seg--current">IDLE</span></span>
+      <span class="bottombar__hint">ESC / P · BOOT</span>
+    </footer>
+  </div>
+
+  <script src="evidence-store.js"></script>
+  <script src="reltree-canvas.js"></script>
+  <script src="tutorial-guide.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

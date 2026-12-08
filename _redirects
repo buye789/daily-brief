@@ -1,0 +1,3 @@
+# Cloudflare Pages (static). /api/* 在云端不可用，需本机 npm run serve。
+/reader  /reader.html  200
+/  /index.html  200

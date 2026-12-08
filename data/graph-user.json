@@ -1,0 +1,6 @@
+{
+  "updatedAt": "2026-12-05T09:20:22.059Z",
+  "nodes": [],
+  "edges": [],
+  "note": "Runtime graph lives in localStorage; use RELATION TREE → 导出 graph JSON"
+}

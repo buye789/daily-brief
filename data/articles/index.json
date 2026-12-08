@@ -1,0 +1,186 @@
+{
+  "updatedAt": "2026-12-06T14:42:57.278Z",
+  "count": 20,
+  "items": [
+    {
+      "id": "juejin-1",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "readability",
+      "charCount": 15027,
+      "sourceName": "掘金",
+      "fetchedAt": "2026-12-04T15:10:21.702Z"
+    },
+    {
+      "id": "juejin-2",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 1733,
+      "sourceName": "掘金",
+      "fetchedAt": "2026-12-05T05:42:41.815Z"
+    },
+    {
+      "id": "juejin-3",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 2286,
+      "sourceName": "掘金",
+      "fetchedAt": "2026-12-05T05:42:42.477Z"
+    },
+    {
+      "id": "juejin-4",
+      "status": "partial",
+      "completeness": "THIN",
+      "method": "rss-summary",
+      "charCount": 72,
+      "sourceName": "掘金",
+      "fetchedAt": "2026-12-05T05:42:44.165Z"
+    },
+    {
+      "id": "juejin-5",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 2763,
+      "sourceName": "掘金",
+      "fetchedAt": "2026-12-05T05:42:45.020Z"
+    },
+    {
+      "id": "openai-news-1",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "readability",
+      "charCount": 9557,
+      "sourceName": "OpenAI News",
+      "fetchedAt": "2026-12-04T15:10:23.997Z"
+    },
+    {
+      "id": "openai-news-2",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 6474,
+      "sourceName": "OpenAI News",
+      "fetchedAt": "2026-12-05T05:42:46.839Z"
+    },
+    {
+      "id": "openai-news-3",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 3590,
+      "sourceName": "OpenAI News",
+      "fetchedAt": "2026-12-05T05:42:47.871Z"
+    },
+    {
+      "id": "openai-news-4",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 3734,
+      "sourceName": "OpenAI News",
+      "fetchedAt": "2026-12-05T05:42:48.943Z"
+    },
+    {
+      "id": "openai-news-5",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "readability",
+      "charCount": 5391,
+      "sourceName": "OpenAI News",
+      "fetchedAt": "2026-12-05T05:42:50.179Z"
+    },
+    {
+      "id": "solidot-1",
+      "status": "ok",
+      "completeness": "COMPLETE",
+      "method": "firecrawl",
+      "charCount": 292,
+      "sourceName": "Solidot 奇客",
+      "fetchedAt": "2026-12-06T14:42:49.967Z"
+    },
+    {
+      "id": "solidot-2",
+      "status": "ok",
+      "completeness": "COMPLETE",
+      "method": "firecrawl",
+      "charCount": 272,
+      "sourceName": "Solidot 奇客",
+      "fetchedAt": "2026-12-06T14:42:51.086Z"
+    },
+    {
+      "id": "solidot-3",
+      "status": "ok",
+      "completeness": "GOOD",
+      "method": "firecrawl",
+      "charCount": 11971,
+      "sourceName": "Solidot 奇客",
+      "fetchedAt": "2026-12-06T14:42:53.707Z"
+    },
+    {
+      "id": "solidot-4",
+      "status": "ok",
+      "completeness": "COMPLETE",
+      "method": "firecrawl",
+      "charCount": 408,
+      "sourceName": "Solidot 奇客",
+      "fetchedAt": "2026-12-06T14:42:55.084Z"
+    },
+    {
+      "id": "solidot-5",
+      "status": "ok",
+      "completeness": "COMPLETE",
+      "method": "firecrawl",
+      "charCount": 370,
+      "sourceName": "Solidot 奇客",
+      "fetchedAt": "2026-12-06T14:42:56.862Z"
+    },
+    {
+      "id": "tldr-ai-1",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "firecrawl",
+      "charCount": 6151,
+      "sourceName": "TLDR AI",
+      "fetchedAt": "2026-12-04T16:02:15.245Z"
+    },
+    {
+      "id": "tldr-ai-2",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "readability",
+      "charCount": 5601,
+      "sourceName": "TLDR AI",
+      "fetchedAt": "2026-12-05T05:42:52.481Z"
+    },
+    {
+      "id": "tldr-ai-3",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "readability",
+      "charCount": 6854,
+      "sourceName": "TLDR AI",
+      "fetchedAt": "2026-12-05T05:42:53.514Z"
+    },
+    {
+      "id": "tldr-ai-4",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "readability",
+      "charCount": 6597,
+      "sourceName": "TLDR AI",
+      "fetchedAt": "2026-12-05T05:42:54.539Z"
+    },
+    {
+      "id": "tldr-ai-5",
+      "status": "ok",
+      "completeness": "FULL-ISH",
+      "method": "readability",
+      "charCount": 7525,
+      "sourceName": "TLDR AI",
+      "fetchedAt": "2026-12-05T05:42:56.170Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "detroit-daily-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Detroit-style daily brief MVP: fetch sources → JSON → CRT frontend",
+  "type": "module",
+  "scripts": {
+    "build:brief": "node scripts/build-brief.mjs",
+    "build:brief:tech": "node scripts/build-brief.mjs --package tech-ai",
+    "fetch:articles": "node scripts/fetch-articles.mjs",
+    "fetch:articles:sample": "node scripts/fetch-articles.mjs --limit=3",
+    "fetch:articles:missing": "node scripts/fetch-articles.mjs --missing --limit=40",
+    "fetch:articles:all": "node scripts/fetch-articles.mjs --limit=40",
+    "clean:articles": "node scripts/clean-articles.mjs",
+    "build:day": "node scripts/build-brief.mjs && node scripts/fetch-articles.mjs --missing --limit=40",
+    "brief:feishu": "node scripts/push-feishu-brief.mjs",
+    "brief:feishu:dry": "node scripts/push-feishu-brief.mjs --dry-run",
+    "day:feishu": "node scripts/build-brief.mjs && node scripts/push-feishu-brief.mjs",
+    "broadcast:check": "node scripts/should-broadcast.mjs",
+    "day:feishu:gated": "node scripts/should-broadcast.mjs && node scripts/build-brief.mjs && node scripts/push-feishu-brief.mjs",
+    "serve": "node scripts/kg-bridge.mjs",
+    "serve:static": "npx --yes serve . -p 5177",
+    "pages:build": "node scripts/build-pages-dist.mjs",
+    "pages:deploy": "node scripts/build-pages-dist.mjs && npx --yes wrangler@4 pages deploy dist-pages --project-name=buye-daily-brief",
+    "kg:inbox": "node scripts/kg-inbox-run.mjs",
+    "kg:watch": "node scripts/kg-watch.mjs",
+    "kg:viz": "node scripts/ensure-kg-viz.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.15"
+  }
+}

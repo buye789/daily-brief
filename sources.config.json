@@ -1,0 +1,73 @@
+[
+  {
+    "id": "solidot",
+    "name": "Solidot 奇客",
+    "type": "rss",
+    "url": "https://www.solidot.org/index.rss",
+    "category": "tech",
+    "subcategory": "cn-tech",
+    "enabled": true,
+    "package": "tech-ai"
+  },
+  {
+    "id": "juejin",
+    "name": "掘金",
+    "type": "rss",
+    "url": "https://juejin.cn/rss",
+    "category": "tech",
+    "subcategory": "cn-community",
+    "enabled": true,
+    "package": "tech-ai"
+  },
+  {
+    "id": "openai-news",
+    "name": "OpenAI News",
+    "type": "rss",
+    "url": "https://openai.com/news/rss.xml",
+    "category": "tech",
+    "subcategory": "ai-news",
+    "enabled": true,
+    "package": "tech-ai"
+  },
+  {
+    "id": "huggingface-blog",
+    "name": "Hugging Face Blog",
+    "type": "rss",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "category": "tech",
+    "subcategory": "ai-news",
+    "enabled": false,
+    "package": "tech-ai",
+    "_note": "默认关闭：部分网络连不上 huggingface.co。能通或有代理时自行改回 enabled: true。"
+  },
+  {
+    "id": "tldr-ai",
+    "name": "TLDR AI",
+    "type": "rss",
+    "url": "https://tldr.tech/api/rss/ai",
+    "category": "tech",
+    "subcategory": "ai-news",
+    "enabled": true,
+    "package": "tech-ai"
+  },
+  {
+    "id": "bbc-business",
+    "name": "BBC Business",
+    "type": "rss",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "category": "finance",
+    "subcategory": "news",
+    "enabled": false,
+    "package": "finance"
+  },
+  {
+    "id": "bbc-world",
+    "name": "BBC World",
+    "type": "rss",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "category": "politics",
+    "subcategory": "world",
+    "enabled": false,
+    "package": "politics"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "juejin-4",
+  "url": "https://juejin.cn/post/7715032633369919542",
+  "title": "【重磅】用AI玩转抖音，抖音CLI全面发布",
+  "sourceId": "juejin",
+  "sourceName": "掘金",
+  "sectionId": "juejin",
+  "summary": "抖音CLI能做什么？在你的AI Agent里（Trae/豆包工作等），装上三大全新能力，连接抖音、做张兴趣卡、捏个AI分身，开启抖音新AI玩法！",
+  "markdown": "抖音CLI能做什么？在你的AI Agent里（Trae/豆包工作等），装上三大全新能力，连接抖音、做张兴趣卡、捏个AI分身，开启抖音新AI玩法！",
+  "method": "rss-summary",
+  "status": "partial",
+  "completeness": "THIN",
+  "charCount": 72,
+  "warning": "html: html HTTP 404 | cloud: firecrawl: firecrawl empty/short (keys=markdown,metadata) | xcrawl: no API key",
+  "fetchedAt": "2026-12-05T05:42:44.165Z",
+  "structured": {
+    "headline": "【重磅】用AI玩转抖音，抖音CLI全面发布",
+    "byline": "",
+    "author": "",
+    "publishedAt": "",
+    "tags": [],
+    "lede": "抖音CLI能做什么？在你的AI Agent里（Trae/豆包工作等），装上三大全新能力，连接抖音、做张兴趣卡、捏个AI分身，开启抖音新AI玩法！",
+    "body": "抖音CLI能做什么？在你的AI Agent里（Trae/豆包工作等），装上三大全新能力，连接抖音、做张兴趣卡、捏个AI分身，开启抖音新AI玩法！",
+    "paragraphs": [
+      "抖音CLI能做什么？在你的AI Agent里（Trae/豆包工作等），装上三大全新能力，连接抖音、做张兴趣卡、捏个AI分身，开启抖音新AI玩法！"
+    ],
+    "sourceLinks": [],
+    "removedNoise": false,
+    "rawCharCount": 72,
+    "cleanCharCount": 72
+  },
+  "cleanedAt": "2026-12-05T07:50:26.379Z"
+}

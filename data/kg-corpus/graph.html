@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>buye KG · graph-seed</title>
+  <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; font-family: ui-monospace, monospace; background: #0a0a0a; color: #eaeaea; }
+    header { padding: 0.85rem 1.1rem; border-bottom: 1px solid #2a2a2a; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    h1 { font-size: 1rem; margin: 0; letter-spacing: 0.08em; text-transform: uppercase; }
+    .dim { color: #7a7a7a; font-size: 12px; }
+    #net { height: calc(100vh - 210px); border-bottom: 1px solid #2a2a2a; }
+    #panel { padding: 1rem 1.1rem; }
+    #panel h2 { margin: 0 0 0.4rem; font-size: 1.05rem; text-transform: none; letter-spacing: normal; }
+    #panel pre { white-space: pre-wrap; color: #bdbdbd; font-size: 12px; line-height: 1.55; }
+    a { color: #5ec8ff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>buye Long-term KG</h1>
+      <div class="dim">Path A · has_evidence only · no Graphify</div>
+    </div>
+    <div class="dim"><a href="./wiki-map.md">wiki-map.md</a> · <a href="./index.md">index.md</a></div>
+  </header>
+  <div id="net"></div>
+  <div id="panel">
+    <h2 id="title">点击概念或证据节点</h2>
+    <div class="dim" id="meta"></div>
+    <pre id="body"></pre>
+  </div>
+  <script>
+    const SEED = {
+  "updatedAt": "2026-12-06T09:55:46.810Z",
+  "kind": "detroit-kg-seed",
+  "nodes": [
+    {
+      "id": "kg_mxace389_qr584",
+      "label": "免疫蛋白",
+      "conceptId": "concept_mxacdrzz_rx9rq",
+      "evidenceIds": [
+        "clip_mxabvzqi_c4j0l"
+      ],
+      "submittedAt": "2026-12-05T11:41:41.720Z"
+    },
+    {
+      "id": "kg_mxace387_4fq18",
+      "label": "今年冬季中国",
+      "conceptId": "concept_mxacdryw_s7u0o",
+      "evidenceIds": [
+        "clip_mxabvzqi_xhyuy"
+      ],
+      "submittedAt": "2026-12-05T11:41:41.718Z"
+    },
+    {
+      "id": "kg_mxace384_t72tn",
+      "label": "鬣蜥的一种免疫蛋",
+      "conceptId": "concept_mxabww0k_n15a0",
+      "evidenceIds": [
+        "clip_mxabvzqi_c4j0l"
+      ],
+      "submittedAt": "2026-12-05T11:41:41.715Z"
+    },
+    {
+      "id": "kg_mxace382_t1zpx",
+      "label": "今年冬季中国气温",
+      "conceptId": "concept_mxabwvz7_340gp",
+      "evidenceIds": [
+        "clip_mxabvzqi_xhyuy"
+      ],
+      "submittedAt": "2026-12-05T11:41:41.712Z"
+    },
+    {
+      "id": "kg_mxace37y_2vqrf",
+      "label": "AI",
+      "conceptId": "concept_mxabwvul_d6qie",
+      "evidenceIds": [
+        "clip_mxa8h7li_jorju",
+        "clip_mxa8hjch_gcfu7",
+        "clip_mxa8vjp4_2wfcn"
+      ],
+      "submittedAt": "2026-12-05T11:41:41.706Z"
+    }
+  ],
+  "edges": [
+    {
+      "from": "kg_mxace389_qr584",
+      "to": "clip_mxabvzqi_c4j0l",
+      "type": "has_evidence"
+    },
+    {
+      "from": "kg_mxace387_4fq18",
+      "to": "clip_mxabvzqi_xhyuy",
+      "type": "has_evidence"
+    },
+    {
+      "from": "kg_mxace384_t72tn",
+      "to": "clip_mxabvzqi_c4j0l",
+      "type": "has_evidence"
+    },
+    {
+      "from": "kg_mxace382_t1zpx",
+      "to": "clip_mxabvzqi_xhyuy",
+      "type": "has_evidence"
+    },
+    {
+      "from": "kg_mxace37y_2vqrf",
+      "to": "clip_mxa8h7li_jorju",
+      "type": "has_evidence"
+    },
+    {
+      "from": "kg_mxace37y_2vqrf",
+      "to": "clip_mxa8hjch_gcfu7",
+      "type": "has_evidence"
+    },
+    {
+      "from": "kg_mxace37y_2vqrf",
+      "to": "clip_mxa8vjp4_2wfcn",
+      "type": "has_evidence"
+    }
+  ],
+  "evidence": [
+    {
+      "clipId": "clip_mxabvzqi_c4j0l",
+      "text": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+      "quote": "根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物如何抵御病毒感染却知之甚少。例如有鳞爬行动物（或称有鳞类）包含 1 万 2000",
+      "articleId": "solidot-2",
+      "articleTitle": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+      "sourceId": "solidot",
+      "sectionId": "solidot",
+      "conceptEntryId": "kg_mxace389_qr584",
+      "conceptLabel": "免疫蛋白"
+    },
+    {
+      "clipId": "clip_mxabvzqi_xhyuy",
+      "text": "今年冬季中国气温总体偏高",
+      "quote": "中国气象局说，南方多地近期无明显冷空气，叠加暖湿气流北上，以及多阴雨天气造成夜间不能有效降温等因素，导致南方多地天气回暖。此外，受厄尔尼诺影响，预计今年冬季，中国气温总体偏高，但冷暖起伏大，冷空气过程和寒潮频次偏多，呈前冬冷、后冬暖，12",
+      "articleId": "solidot-1",
+      "articleTitle": "今年冬季中国气温总体偏高",
+      "sourceId": "solidot",
+      "sectionId": "solidot",
+      "conceptEntryId": "kg_mxace387_4fq18",
+      "conceptLabel": "今年冬季中国"
+    },
+    {
+      "clipId": "clip_mxabvzqi_c4j0l",
+      "text": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+      "quote": "根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物如何抵御病毒感染却知之甚少。例如有鳞爬行动物（或称有鳞类）包含 1 万 2000",
+      "articleId": "solidot-2",
+      "articleTitle": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+      "sourceId": "solidot",
+      "sectionId": "solidot",
+      "conceptEntryId": "kg_mxace384_t72tn",
+      "conceptLabel": "鬣蜥的一种免疫蛋"
+    },
+    {
+      "clipId": "clip_mxabvzqi_xhyuy",
+      "text": "今年冬季中国气温总体偏高",
+      "quote": "中国气象局说，南方多地近期无明显冷空气，叠加暖湿气流北上，以及多阴雨天气造成夜间不能有效降温等因素，导致南方多地天气回暖。此外，受厄尔尼诺影响，预计今年冬季，中国气温总体偏高，但冷暖起伏大，冷空气过程和寒潮频次偏多，呈前冬冷、后冬暖，12",
+      "articleId": "solidot-1",
+      "articleTitle": "今年冬季中国气温总体偏高",
+      "sourceId": "solidot",
+      "sectionId": "solidot",
+      "conceptEntryId": "kg_mxace382_t1zpx",
+      "conceptLabel": "今年冬季中国气温"
+    },
+    {
+      "clipId": "clip_mxa8h7li_jorju",
+      "text": "和不少打算转 AI Agent 的前后端朋友聊天，发现很多同学在现阶段会有这么个困惑：每天高强度的写各种 Prompt，RAG 比较了解甚至简单搭过，LangC",
+      "quote": "和不少打算转 AI Agent 的前后端朋友聊天，发现很多同学在现阶段会有这么个困惑：每天高强度的写各种 Prompt，RAG 比较了解甚至简单搭过，LangChain/LangGraph、",
+      "articleId": "juejin-1",
+      "articleTitle": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "sourceId": "juejin",
+      "sectionId": "juejin",
+      "conceptEntryId": "kg_mxace37y_2vqrf",
+      "conceptLabel": "AI"
+    },
+    {
+      "clipId": "clip_mxa8hjch_gcfu7",
+      "text": "带来的新生意」为主题，设置主题演讲、圆桌对谈、四大分论坛、创作者开放麦和 AI 作品展区，邀请开发者、创业者、产品人及 AI 行业从业者齐聚一堂，分享实践经验，",
+      "quote": "带来的新生意」为主题，设置主题演讲、圆桌对谈、四大分论坛、创作者开放麦和 AI 作品展区，邀请开发者、创业者、产品人及 AI 行业从业者齐聚一堂，分享实践经验，交",
+      "articleId": "juejin-2",
+      "articleTitle": "聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名",
+      "sourceId": "juejin",
+      "sectionId": "juejin",
+      "conceptEntryId": "kg_mxace37y_2vqrf",
+      "conceptLabel": "AI"
+    },
+    {
+      "clipId": "clip_mxa8vjp4_2wfcn",
+      "text": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "quote": "大家好，我是 COCO。 最近和不少打算转 AI Agent 的前后端朋友聊天，发现很多同学在现阶段会有这么个困惑：每天高强度的写各种 Prompt，RAG 比较了解甚至简单搭过，LangChain/",
+      "articleId": "juejin-1",
+      "articleTitle": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
+      "sourceId": "juejin",
+      "sectionId": "juejin",
+      "conceptEntryId": "kg_mxace37y_2vqrf",
+      "conceptLabel": "AI"
+    }
+  ]
+};
+    const evid = new Map((SEED.evidence || []).map((e) => [e.clipId, e]));
+    const nodes = [];
+    const edges = [];
+    for (const n of SEED.nodes || []) {
+      nodes.push({ id: n.id, label: n.label, group: "concept", shape: "dot", size: 18,
+        color: { background: "#1a1510", border: "#ffb347" }, font: { color: "#eaeaea", face: "monospace", size: 13 }, raw: n });
+    }
+    const clipSeen = new Set();
+    for (const e of SEED.edges || []) {
+      if (e.type !== "has_evidence") continue;
+      const clip = evid.get(e.to) || { clipId: e.to, text: e.to, missing: true };
+      if (!clipSeen.has(e.to)) {
+        clipSeen.add(e.to);
+        nodes.push({ id: e.to, label: (clip.articleTitle || clip.text || e.to).slice(0, 18), group: "evidence", shape: "box",
+          color: { background: "#121212", border: "#5ec8ff" }, font: { color: "#eaeaea", face: "monospace", size: 11 }, raw: clip });
+      }
+      edges.push({ from: e.from, to: e.to, arrows: "to", label: "has_evidence", font: { size: 9, color: "#7a7a7a" }, color: { color: "#3a3a3a" } });
+    }
+    if (typeof vis === "undefined") {
+      document.getElementById("net").innerHTML =
+        '<p style="padding:1.1rem;line-height:1.6">可视化库未加载（CDN 不可用）。请打开 <a href="./wiki-map.md">wiki-map.md</a> 查看结构图。</p>';
+      document.getElementById("title").textContent = "CDN 不可用";
+      document.getElementById("body").textContent = "vis-network 未加载；图谱数据仍在 graph-seed.json / wiki-map.md。";
+    } else {
+      const network = new vis.Network(document.getElementById("net"),
+        { nodes: new vis.DataSet(nodes), edges: new vis.DataSet(edges) },
+        { physics: { stabilization: true, barnesHut: { gravitationalConstant: -2800, springLength: 120 } }, interaction: { hover: true } });
+      network.on("click", (params) => {
+        const id = params.nodes[0];
+        if (!id) return;
+        const node = nodes.find((n) => n.id === id);
+        if (!node) return;
+        const titleEl = document.getElementById("title");
+        const metaEl = document.getElementById("meta");
+        const bodyEl = document.getElementById("body");
+        if (node.group === "concept") {
+          const n = node.raw;
+          titleEl.textContent = n.label;
+          metaEl.textContent = "concept · " + (n.evidenceIds || []).length + " 证据 · " + (n.submittedAt || "");
+          bodyEl.textContent = (n.evidenceIds || []).map((cid) => {
+            const ev = evid.get(cid);
+            if (!ev) return "- " + cid;
+            return "- [" + (ev.articleTitle || ev.text || cid) + "]\n  " + (ev.quote || ev.text || "");
+          }).join("\n\n") || "(无证据)";
+        } else {
+          const ev = node.raw;
+          titleEl.textContent = ev.articleTitle || ev.text || ev.clipId;
+          metaEl.textContent = "evidence · " + (ev.articleId || "") + " · " + (ev.clipId || "");
+          bodyEl.textContent = (ev.quote || ev.text || "(无摘录)");
+        }
+      });
+    }
+  </script>
+</body>
+</html>
