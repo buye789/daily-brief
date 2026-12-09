@@ -1,0 +1,81 @@
+# 高频巡检 + 用户自定义播报时间（data/schedule.json 的 at + tz）
+# 不要改 cron 来「调用户时间」——改仓库里的 schedule.json 或 Variables: BROADCAST_AT
+#
+# Secrets: FEISHU_APP_ID / FEISHU_APP_SECRET / FEISHU_FOLDER_TOKEN（FOLDER 可选）
+# 可选: DEEPSEEK_API_KEY / BROADCAST_AT / REPORT_TZ / BROADCAST_ENABLED
+name: daily-feishu-brief
+
+on:
+  schedule:
+    # 每 15 分钟巡检一次（UTC）；是否开火由 should-broadcast 决定
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Restore broadcast stamp
+        uses: actions/cache@v4
+        with:
+          path: data/broadcast-stamp.json
+          key: broadcast-stamp-v1
+          restore-keys: |
+            broadcast-stamp-
+
+      - name: Install deps
+        run: npm install
+
+      - name: Clock gate
+        id: gate
+        env:
+          BROADCAST_AT: ${{ vars.BROADCAST_AT }}
+          REPORT_TZ: ${{ vars.REPORT_TZ }}
+          BROADCAST_ENABLED: ${{ vars.BROADCAST_ENABLED }}
+        run: |
+          set +e
+          npm run broadcast:check
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" = "0" ]; then
+            echo "fire=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "fire=false" >> "$GITHUB_OUTPUT"
+            if [ "$code" != "2" ]; then
+              exit "$code"
+            fi
+          fi
+
+      - name: Build brief
+        if: steps.gate.outputs.fire == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          BRIEF_PACKAGE: tech-ai
+          REPORT_TZ: ${{ vars.REPORT_TZ }}
+        run: npm run build:brief
+
+      - name: Push Feishu doc
+        if: steps.gate.outputs.fire == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_FOLDER_TOKEN: ${{ secrets.FEISHU_FOLDER_TOKEN }}
+          REPORT_TZ: ${{ vars.REPORT_TZ }}
+          BROADCAST_AT: ${{ vars.BROADCAST_AT }}
+        run: npm run brief:feishu
+
+      - name: Persist broadcast stamp
+        if: steps.gate.outputs.fire == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/cache/save@v4
+        with:
+          path: data/broadcast-stamp.json
+          key: broadcast-stamp-v1-${{ github.run_id }}
