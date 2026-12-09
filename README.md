@@ -20,9 +20,6 @@ npm run serve
 
 打开 http://localhost:5177
 
-### Cloudflare Pages（静态托管）
-
-只托管前端 + `data/` 快照，**不含**本机桥 `/api/*`（播报保存、KG 派单需本机 `npm run serve`）。
 
 ```powershell
 npx wrangler login
